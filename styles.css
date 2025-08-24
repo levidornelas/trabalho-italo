@@ -1,0 +1,24 @@
+:root {
+            --primary-color: #ff0000;   
+            --secondary-color: #ffffff; 
+            --accent-color: #000000;    
+            --light-color: #f5f5f5;
+            --dark-color: #000000;
+        }
+
+        /* Backgrounds */
+        .bg-primary { background-color: var(--primary-color) !important; }
+        .bg-secondary { background-color: var(--secondary-color) !important; }
+        .bg-danger { background-color: var(--accent-color) !important; }
+        .bg-dark { background-color: var(--dark-color) !important; }
+        .bg-light { background-color: var(--light-color) !important; }
+
+        /* Textos */
+        .text-primary { color: var(--primary-color) !important; }
+        .text-danger { color: var(--accent-color) !important; }
+
+        /* Botões */
+        .btn-primary { background-color: var(--accent-color) !important; border: none; }
+        .btn-primary:hover { background-color: #b9050e !important; }
+        .btn-outline-primary { color: var(--accent-color) !important; border: 1px solid var(--accent-color) !important; }
+        .btn-outline-primary:hover { background-color: var(--accent-color) !important; color: #fff !important; }
